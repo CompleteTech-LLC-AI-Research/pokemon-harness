@@ -1,0 +1,137 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Memory-first automation harness for Pokemon Red, Blue and Yellow with a typed Session API and MCP server",
+   "icon_sha256": "b4938944993586bc31f2f8bb8957cf2940c57a35ff9fc76a3c723555ecb0a5c7",
+   "language": "Python",
+   "license": "LGPL-3.0",
+   "override_sha256": null,
+   "owner": "CompleteTech-LLC-AI-Research",
+   "repo": "pokemon-harness",
+   "topics": [
+    "agent-harness",
+    "automation-harness",
+    "complete-tech-ai-research",
+    "mcp",
+    "pokemon",
+    "python"
+   ],
+   "type": "mcp-server",
+   "visibility": "public"
+  },
+  "missing": [
+   "generation:docs/images/banner.png",
+   "generation:docs/images/card.svg",
+   "staged:docs/images/banner.png",
+   "staged:docs/images/card.svg"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "38d7b1f6313bf201e089f5d8ecf2b2c940fa6266c199d3c65eb0f83317888729"
+   },
+   "assets/banner.jpg": {
+    "sha256": "a92fd40dbe927b2a006c095a83dddae51f0016b33b0d35b35186f9c5ed3ed7f2"
+   },
+   "docs/images/banner.png": {
+    "sha256": "ed30023d7a7fb8f541a463ae4528a5059cee7b6f856bc220c7137dfa7e37f970"
+   },
+   "docs/images/card.svg": {
+    "sha256": "31cd4303ccae786b804a02da33a40b486a43b190c0f1188d4a11a97294826112"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 77040,
+   "chips": [
+    {
+     "box": [
+      520,
+      257.9,
+      96.1,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Python"
+    },
+    {
+     "box": [
+      628.1,
+      257.9,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    },
+    {
+     "box": [
+      720.2,
+      257.9,
+      147.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "CI workflows"
+    }
+   ],
+   "fingerprint": "4eec97c255fbc6a2f0cee132cdeade046d1bbb8ae883a396874f31ab6f158f19",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1218384251,
+   "scale": 1,
+   "sha256": "ed30023d7a7fb8f541a463ae4528a5059cee7b6f856bc220c7137dfa7e37f970",
+   "staged_description": {
+    "live_description_sha256": "0f2ea8d54bf16b88e751d80b40fb6deae145258799a3902ad966f7891b79ee4a",
+    "sha256": "135217e1fcaf404a7fa429ab16febeb87901147d27aa14c1e16c4dcd5be20db2",
+    "text": "Run pokered-harness from its source and development instructions."
+   }
+  },
+  "card.svg": {
+   "bytes": 24974,
+   "fingerprint": "4eec97c255fbc6a2f0cee132cdeade046d1bbb8ae883a396874f31ab6f158f19",
+   "repository_id": 1218384251,
+   "sha256": "31cd4303ccae786b804a02da33a40b486a43b190c0f1188d4a11a97294826112",
+   "staged_description": {
+    "live_description_sha256": "0f2ea8d54bf16b88e751d80b40fb6deae145258799a3902ad966f7891b79ee4a",
+    "sha256": "135217e1fcaf404a7fa429ab16febeb87901147d27aa14c1e16c4dcd5be20db2",
+    "text": "Run pokered-harness from its source and development instructions."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "d09e2640c874096f4450ba5a0e3ef5cd51e284e24d78f4e912fc6b15f36fb9cf",
+  "first_run_at": "2026-11-30T15:11:11Z",
+  "last_changed_at": "2026-11-30T15:11:11Z",
+  "last_run_at": "2026-11-30T15:11:11Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC-AI-Research/pokemon-harness",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
