@@ -50,18 +50,30 @@ PARTY_OT_SIZE = 11
 PARTY_NICK_SIZE = 11
 
 
-def _close_sessions(
+def _cleanup_pair(
+    link: object | None,
     *labeled_sessions: tuple[str, object | None],
     active_error: BaseException | None = None,
 ) -> None:
-    """Close every session, then surface all teardown failures."""
-    failures: list[Exception] = []
+    """Detach an owned pair link if present, then close every session."""
+    failures: list[BaseException] = []
+    if link is not None:
+        try:
+            link.detach_all()  # type: ignore[attr-defined]
+        except BaseException as exc:  # noqa: BLE001 - cleanup must continue
+            exc.add_note("diagnostic cleanup failed for pair link")
+            failures.append(exc)
+            print(
+                f"[diagnostic cleanup] failed to detach pair link: {type(exc).__name__}: {exc}",
+                file=sys.stderr,
+                flush=True,
+            )
     for label, session in labeled_sessions:
         if session is None:
             continue
         try:
             session.close()  # type: ignore[attr-defined]
-        except Exception as exc:  # noqa: BLE001 - cleanup must continue
+        except BaseException as exc:  # noqa: BLE001 - cleanup must continue
             exc.add_note(f"diagnostic cleanup failed for session {label}")
             failures.append(exc)
             print(
@@ -71,10 +83,18 @@ def _close_sessions(
                 flush=True,
             )
     if failures:
-        cleanup_error = ExceptionGroup("diagnostic cleanup failed", failures)
+        cleanup_error = BaseExceptionGroup("diagnostic cleanup failed", failures)
         if active_error is not None:
             raise cleanup_error from active_error
         raise cleanup_error
+
+
+def _close_sessions(
+    *labeled_sessions: tuple[str, object | None],
+    active_error: BaseException | None = None,
+) -> None:
+    """Close every session, then surface all teardown failures."""
+    _cleanup_pair(None, *labeled_sessions, active_error=active_error)
 
 
 def _open_validated_session(
@@ -292,7 +312,7 @@ def main() -> int:
 
     t_start = time.perf_counter()
 
-    a = b = None
+    a = b = link = None
     active_error: BaseException | None = None
     try:
         a, b = _open_battle_sessions(version_a, version_b, view=args.view)
@@ -328,9 +348,7 @@ def main() -> int:
                 _install_hook_counter(sess, sym, bucket, idx)
 
         def tick_both_coarse(frames: int) -> None:
-            for _ in range(frames):
-                a.step(1)
-                b.step(1)
+            link.step_interleaved(frames)
 
         def tick_both_fine(frames: int) -> None:
             link.step_interleaved(frames)
@@ -527,12 +545,10 @@ def main() -> int:
             )
 
         # Post-battle idle hold.
-        if args.view:
+        if args.view and args.hold_after_s > 0:
             hold_s = args.hold_after_s
             print(f"[diagnostic-only] post-battle hold for {hold_s}s...")
-            for _ in range(hold_s * 60):
-                a.step(1)
-                b.step(1)
+            link.step_interleaved(hold_s * 60)
 
         t_total = time.perf_counter() - t_start
         print(f"[diagnostic-only total wall-clock] {t_total:.2f}s")
@@ -541,7 +557,7 @@ def main() -> int:
         active_error = exc
         raise
     finally:
-        _close_sessions(("A", a), ("B", b), active_error=active_error)
+        _cleanup_pair(link, ("A", a), ("B", b), active_error=active_error)
 
 
 if __name__ == "__main__":
