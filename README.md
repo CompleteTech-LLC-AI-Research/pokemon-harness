@@ -1,3 +1,13 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="pokemon-harness by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**CompleteTech AI Research** · [All repositories](https://github.com/CompleteTech-LLC-AI-Research) · [Docs](docs/) · [Contributing](https://github.com/CompleteTech-LLC-AI-Research/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-LLC-AI-Research/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
 <p align="center"><img src="assets/banner.jpg" alt="An abstract grid of glowing teal, amber and violet tiles forming a game world with a small blue probe following a path, above a console-like panel of memory cells." width="100%"></p>
 
 # pokered-harness
@@ -43,7 +53,7 @@ TCP, strict-trade, and strict-battle tiers have not run. See the
 and [release checklist](docs/RELEASE_CHECKLIST.md#current-audit-snapshot).
 
 At `766eaa6aafecad039d5b10934ec36f8ec933645e`, the hosted
-[release-hygiene workflow](https://github.com/CompleteDotTech/pokemon/actions/runs/34028627290)
+[release-hygiene workflow](https://github.com/CompleteTech-LLC-AI-Research/pokemon-harness/actions/runs/34028627290)
 passed. It verifies packaging and a clean wheel-install/runtime contract; it
 does not run the real-ROM remote trade or battle acceptance matrix. The
 documented default is the bundled PyBoy source runtime, not a separately
@@ -89,7 +99,7 @@ repetitions recorded `1,100` passes and `5` failures. Both tiers recorded
 zero errors, skips, xfails, or xpasses. The failing case in both tiers was
 `test_paired_authored_full_frame_calls_preserve_count_render_buttons_and_events`
 with `_queue.Empty`. See the
-[historical gate report](https://github.com/CompleteDotTech/pokemon/actions/runs/34001368361).
+[historical gate report](https://github.com/CompleteTech-LLC-AI-Research/pokemon-harness/actions/runs/34001368361).
 That result neither qualifies nor, by itself, diagnoses the current master
 revision. The historical observations below are retained for investigation,
 not as current acceptance evidence.
@@ -1027,3 +1037,21 @@ timeouts.
 ## License
 
 The harness code is LGPL-3.0-only. No game-derived assets are distributed.
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
