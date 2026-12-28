@@ -1,0 +1,151 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Automate Pokemon Red, Blue and Yellow from Python or an MCP client by reading game memory, using your own ROM.",
+   "icon_sha256": "5d812725746fe533f1121f1957f5124922c0c854257b39f33b55739b3eb72387",
+   "language": "Python",
+   "license": "LGPL-3.0",
+   "override_sha256": "402f80e446463309266550c91e0a00d2db26b51b32a8afb6d8aaf77871f8d952",
+   "owner": "CompleteTech-LLC-AI-Research",
+   "repo": "pokemon-harness",
+   "topics": [
+    "agent-harness",
+    "ai-research",
+    "automation-harness",
+    "complete-tech-ai-research",
+    "completetech",
+    "games",
+    "mcp",
+    "mcp-server",
+    "pokemon",
+    "python"
+   ],
+   "type": "mcp-server",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "912c38097359c7a99a7e08415d7ba81ab91f11f44a9875509855dd36ab5b3651"
+   },
+   "assets/banner.jpg": {
+    "sha256": "a92fd40dbe927b2a006c095a83dddae51f0016b33b0d35b35186f9c5ed3ed7f2"
+   },
+   "docs/images/banner.png": {
+    "sha256": "d02d652f76f90347656bf38f9914631ecfa7a58765a201ef8c67391a80fba578"
+   },
+   "docs/images/card.svg": {
+    "sha256": "aab33d237dec55f60054c43b0fc344eef991ce1aa53330f82a657ab2132e1fcb"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "971b6727a1d9d057d2915d289d2c8f6be6ed9ed24ffe409ffe4e28af9f1dbb39",
+ "inputs": {
+  "description": "Automate Pokemon Red, Blue and Yellow from Python or an MCP client by reading game memory, using your own ROM.",
+  "icon_sha256": "5d812725746fe533f1121f1957f5124922c0c854257b39f33b55739b3eb72387",
+  "language": "Python",
+  "license": "LGPL-3.0",
+  "override_sha256": "402f80e446463309266550c91e0a00d2db26b51b32a8afb6d8aaf77871f8d952",
+  "owner": "CompleteTech-LLC-AI-Research",
+  "repo": "pokemon-harness",
+  "topics": [
+   "agent-harness",
+   "ai-research",
+   "automation-harness",
+   "complete-tech-ai-research",
+   "completetech",
+   "games",
+   "mcp",
+   "mcp-server",
+   "pokemon",
+   "python"
+  ],
+  "type": "mcp-server",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 161484,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      214.8,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Bring your own ROM"
+    },
+    {
+     "box": [
+      746.8,
+      243.0,
+      141.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "manifest",
+     "text": "Python 3.11+"
+    },
+    {
+     "box": [
+      899.8,
+      243.0,
+      110.9,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "LGPL-3.0"
+    }
+   ],
+   "fingerprint": "971b6727a1d9d057d2915d289d2c8f6be6ed9ed24ffe409ffe4e28af9f1dbb39",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1218384251,
+   "scale": 2,
+   "sha256": "d02d652f76f90347656bf38f9914631ecfa7a58765a201ef8c67391a80fba578"
+  },
+  "card.svg": {
+   "bytes": 30048,
+   "fingerprint": "971b6727a1d9d057d2915d289d2c8f6be6ed9ed24ffe409ffe4e28af9f1dbb39",
+   "repository_id": 1218384251,
+   "sha256": "aab33d237dec55f60054c43b0fc344eef991ce1aa53330f82a657ab2132e1fcb"
+  }
+ },
+ "provenance": {
+  "fingerprint": "971b6727a1d9d057d2915d289d2c8f6be6ed9ed24ffe409ffe4e28af9f1dbb39",
+  "first_run_at": "2026-12-28T23:09:28Z",
+  "last_changed_at": "2026-12-28T23:09:28Z",
+  "last_run_at": "2026-12-28T23:09:28Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC-AI-Research/pokemon-harness",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
